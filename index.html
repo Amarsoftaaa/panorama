@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Panorama Restaurant – Moderne Balkanküche mit dem Herz der Glut. Verfeinerte Klassiker, frischer Fisch und charaktervolle Cocktails. Tisch reservieren." />
+  <title>Panorama Restaurant — Moderne Balkanküche</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Hauptnavigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="#hero" class="nav-logo" aria-label="Panorama Restaurant – Startseite">
+      <div class="nav-logo-icon">C</div>
+      <div class="nav-logo-text">
+        Panorama
+        <span>Restaurant</span>
+      </div>
+    </a>
+
+    <!-- Center links -->
+    <ul class="nav-links" role="list">
+      <li><a href="#hero">Startseite</a></li>
+      <li><a href="#ueber-uns">Über Uns</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#speisekarte">Speisekarte</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+
+    <!-- Right -->
+    <div class="nav-right">
+      <a href="tel:+38100000000" class="nav-phone" aria-label="Telefon anrufen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 2.22 2 2 0 012.03 0h3a2 2 0 012 1.72c.13 1 .37 1.98.72 2.92a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.16-1.16a2 2 0 012.11-.45c.94.35 1.92.59 2.92.72a2 2 0 011.72 2z"/></svg>
+        +381 00 000 000
+      </a>
+      <a href="#reservierung" class="btn-cta">Tisch Reservieren</a>
+    </div>
+
+    <!-- Hamburger -->
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Overlay -->
+<div class="nav-mobile-overlay" id="navOverlay" role="dialog" aria-label="Mobilmenü">
+  <a href="#hero">Startseite</a>
+  <a href="#ueber-uns">Über Uns</a>
+  <a href="#galerie">Galerie</a>
+  <a href="#speisekarte">Speisekarte</a>
+  <a href="#kontakt">Kontakt</a>
+  <a href="#reservierung" class="btn-cta">Tisch Reservieren</a>
+</div>
+
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="hero" aria-label="Willkommensbereich">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <span>Seit 2012 — Belgrad</span>
+      </div>
+
+      <h1 class="hero-title">Willkommen im<br>Panorama Restaurant</h1>
+
+      <p class="hero-subtitle">
+        Moderne Balkanküche mit dem Herz der Glut — verfeinerte Klassiker,
+        frischer Fisch und charaktervolle Cocktails.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#reservierung" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Tisch Reservieren
+        </a>
+        <a href="#speisekarte" class="btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          Speisekarte ansehen
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Vertical rotated text -->
+  <div class="hero-vertical-text" aria-hidden="true">
+    RESERVIEREN SIE IHREN PLATZ
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scrollen</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ÜBER UNS
+     ============================================================ -->
+<section id="ueber-uns" aria-label="Über uns">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Text column -->
+      <div class="about-text">
+        <span class="section-label reveal">Unsere Geschichte</span>
+        <h2 class="section-title reveal" data-delay="100">Tradition trifft<br>moderne Küche</h2>
+        <div class="section-divider reveal" data-delay="150"></div>
+
+        <p class="reveal" data-delay="200">
+          Das Panorama Restaurant wurde 2012 mit einer einfachen Vision gegründet: die authentische Vielfalt der Balkanküche in modernem Gewand zu präsentieren. Jedes Gericht erzählt eine Geschichte von Herkunft, Handwerk und Leidenschaft.
+        </p>
+        <p class="reveal" data-delay="280">
+          Unser Küchenchef vereint traditionelle Zubereitungsweisen mit zeitgenössischen Techniken. Saisonale Zutaten aus der Region bilden die Basis für Gerichte, die sowohl vertraut als auch überraschend sind — verfeinert durch Jahre kulinarischer Erfahrung.
+        </p>
+        <p class="reveal" data-delay="360">
+          Von handgemachten Gnocchi bis zum zart gegrillten Oktopus — bei uns ist jeder Besuch ein Erlebnis, das die Sinne anspricht und die Seele wärmt.
+        </p>
+
+        <div class="about-signature reveal" data-delay="440">
+          <div class="about-signature-line"></div>
+          <span>Marko Petrović, Küchenchef</span>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+          <div class="stat-card reveal" data-delay="100">
+            <div class="stat-number" data-count="12" data-suffix="+">0</div>
+            <div class="stat-label">Jahre Erfahrung</div>
+          </div>
+          <div class="stat-card reveal" data-delay="200">
+            <div class="stat-number" data-count="200" data-suffix="+">0</div>
+            <div class="stat-label">Gerichte</div>
+          </div>
+          <div class="stat-card reveal" data-delay="300">
+            <div class="stat-number" data-count="49" data-prefix="" data-suffix="">0</div>
+            <div class="stat-label">★ Bewertung</div>
+          </div>
+          <div class="stat-card reveal" data-delay="400">
+            <div class="stat-number" data-count="5000" data-suffix="+">0</div>
+            <div class="stat-label">Zufriedene Gäste</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Image column -->
+      <div class="about-image-wrap reveal-right">
+        <img
+          src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=80"
+          alt="Unser Restaurant Interieur — elegantes Ambiente im Panorama"
+          loading="lazy"
+        />
+        <div class="about-image-badge">
+          <strong>12</strong>
+          <span>Jahre<br>Passion</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SPEISEKARTE
+     ============================================================ -->
+<section id="speisekarte" aria-label="Speisekarte">
+  <div class="container">
+
+    <div class="menu-header">
+      <span class="section-label reveal">Unsere Küche</span>
+      <h2 class="section-title reveal" data-delay="100">Speisekarte</h2>
+      <div class="section-divider reveal" data-delay="150"></div>
+      <p class="reveal" style="color:rgba(255,255,255,0.55); max-width:480px; margin:0 auto;" data-delay="200">
+        Frische Zutaten, meisterhafte Zubereitung — entdecken Sie unsere Auswahl an Vor&shy;speisen, Hauptgerichten, Desserts und Cocktails.
+      </p>
+    </div>
+
+    <!-- Tab buttons -->
+    <div class="menu-tabs reveal" data-delay="250" role="tablist" aria-label="Speisekarte Kategorien">
+      <button class="tab-btn active" data-tab="alle" role="tab" aria-selected="true">Alle</button>
+      <button class="tab-btn" data-tab="vorspeisen" role="tab" aria-selected="false">Vorspeisen</button>
+      <button class="tab-btn" data-tab="hauptgerichte" role="tab" aria-selected="false">Hauptgerichte</button>
+      <button class="tab-btn" data-tab="desserts" role="tab" aria-selected="false">Desserts</button>
+      <button class="tab-btn" data-tab="cocktails" role="tab" aria-selected="false">Cocktails</button>
+    </div>
+
+    <!-- ── ALLE ── -->
+    <div class="menu-panel active" data-panel="alle">
+      <div class="menu-grid">
+        <span class="menu-category-label">Vorspeisen</span>
+
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tatar Steak</div>
+            <div class="menu-item-desc">Handgehacktes Rinderfilet, Kapern, Senf, Eigelb</div>
+          </div>
+          <div class="menu-item-price">9,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Lachscarpaccio</div>
+            <div class="menu-item-desc">Fein geschnittener Räucherlachs, Zitrus-Vinaigrette, Kapern</div>
+          </div>
+          <div class="menu-item-price">8,90 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gegrillter Oktopus</div>
+            <div class="menu-item-desc">Zarter Oktopus vom Grill, Olivenöl, Zitrone, Rosmarin</div>
+          </div>
+          <div class="menu-item-price">11,00 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Burrata mit Tomaten</div>
+            <div class="menu-item-desc">Frische Burrata, Heirloom-Tomaten, Basilikumöl, Fleur de Sel</div>
+          </div>
+          <div class="menu-item-price">8,20 EUR</div>
+        </div>
+
+        <span class="menu-category-label">Hauptgerichte</span>
+
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gnocchi mit Kalbsschwanz</div>
+            <div class="menu-item-desc">Hausgemachte Gnocchi, confierter Kalbsschwanz, Trüffelschaum</div>
+          </div>
+          <div class="menu-item-price">14,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Wolfsbarschfilet in Parmesan-Pistazienkruste</div>
+            <div class="menu-item-desc">Wolfsbarsch, Parmesan-Pistazien-Kruste, Safranrisotto</div>
+          </div>
+          <div class="menu-item-price">18,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Kalbsschnitzel Triestino</div>
+            <div class="menu-item-desc">Zartes Kalbsschnitzel, Prosciutto, Salbei, Zitronenbutter</div>
+          </div>
+          <div class="menu-item-price">16,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Rumpsteak vom Grill</div>
+            <div class="menu-item-desc">300 g Rumpsteak, Kräuterbutter, Grillgemüse, Jus</div>
+          </div>
+          <div class="menu-item-price">22,00 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tagliata vom Rumpsteak auf Rucola mit Burrata</div>
+            <div class="menu-item-desc">Geschnittenes Rumpsteak, wilder Rucola, Burrata, Parmesan</div>
+          </div>
+          <div class="menu-item-price">19,50 EUR</div>
+        </div>
+
+        <span class="menu-category-label">Desserts</span>
+
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gratinierte Erdbeeren</div>
+            <div class="menu-item-desc">Frische Erdbeeren, Zabaione-Gratin, Minze</div>
+          </div>
+          <div class="menu-item-price">6,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Panorama Palatschinken</div>
+            <div class="menu-item-desc">Hausgemachte Palatschinken, Walnuss-Honig-Füllung</div>
+          </div>
+          <div class="menu-item-price">5,80 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pistaziencreme auf Schokoladenbiskuit</div>
+            <div class="menu-item-desc">Seidige Pistaziencreme, dunkler Schokoladenbiskuit, Meersalz</div>
+          </div>
+          <div class="menu-item-price">7,20 EUR</div>
+        </div>
+
+        <span class="menu-category-label">Cocktails</span>
+
+        <div class="menu-item" style="grid-column: 1 / -1;">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Signature Cocktails</div>
+            <div class="menu-item-desc">Unsere Barkeeper kreieren exklusive Kreationen mit frischen Zutaten, Premium-Spirits und balkanischer Inspiration</div>
+          </div>
+          <div class="menu-item-price">6,50 – 8,50 EUR</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── VORSPEISEN ── -->
+    <div class="menu-panel" data-panel="vorspeisen">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tatar Steak</div>
+            <div class="menu-item-desc">Handgehacktes Rinderfilet, Kapern, Senf, Eigelb</div>
+          </div>
+          <div class="menu-item-price">9,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Lachscarpaccio</div>
+            <div class="menu-item-desc">Fein geschnittener Räucherlachs, Zitrus-Vinaigrette, Kapern</div>
+          </div>
+          <div class="menu-item-price">8,90 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gegrillter Oktopus</div>
+            <div class="menu-item-desc">Zarter Oktopus vom Grill, Olivenöl, Zitrone, Rosmarin</div>
+          </div>
+          <div class="menu-item-price">11 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Burrata mit Tomaten</div>
+            <div class="menu-item-desc">Frische Burrata, Heirloom-Tomaten, Basilikumöl, Fleur de Sel</div>
+          </div>
+          <div class="menu-item-price">5 EUR</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── HAUPTGERICHTE ── -->
+    <div class="menu-panel" data-panel="hauptgerichte">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gnocchi mit Kalbsschwanz</div>
+            <div class="menu-item-desc">Hausgemachte Gnocchi, confierter Kalbsschwanz, Trüffelschaum</div>
+          </div>
+          <div class="menu-item-price">14,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Wolfsbarschfilet in Parmesan-Pistazienkruste</div>
+            <div class="menu-item-desc">Wolfsbarsch, Parmesan-Pistazien-Kruste, Safranrisotto</div>
+          </div>
+          <div class="menu-item-price">18,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Kalbsschnitzel Triestino</div>
+            <div class="menu-item-desc">Zartes Kalbsschnitzel, Prosciutto, Salbei, Zitronenbutter</div>
+          </div>
+          <div class="menu-item-price">16,50 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Rumpsteak vom Grill</div>
+            <div class="menu-item-desc">300 g Rumpsteak, Kräuterbutter, Grillgemüse, Jus</div>
+          </div>
+          <div class="menu-item-price">22,00 EUR</div>
+        </div>
+        <div class="menu-item" style="grid-column: 1 / -1;">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tagliata vom Rumpsteak auf Rucola mit Burrata</div>
+            <div class="menu-item-desc">Geschnittenes Rumpsteak, wilder Rucola, Burrata, Parmesan</div>
+          </div>
+          <div class="menu-item-price">19,50 EUR</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── DESSERTS ── -->
+    <div class="menu-panel" data-panel="desserts">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gratinierte Erdbeeren</div>
+            <div class="menu-item-desc">Frische Erdbeeren, Zabaione-Gratin, Minze</div>
+          </div>
+          <div class="menu-item-price">6,5 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Panorama Palatschinken</div>
+            <div class="menu-item-desc">Hausgemachte Palatschinken, Walnuss-Honig-Füllung</div>
+          </div>
+          <div class="menu-item-price">5,8 EUR</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pistaziencreme auf Schokoladenbiskuit</div>
+            <div class="menu-item-desc">Seidige Pistaziencreme, dunkler Schokoladenbiskuit, Meersalz</div>
+          </div>
+          <div class="menu-item-price">7,2 EUR</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── COCKTAILS ── -->
+    <div class="menu-panel" data-panel="cocktails">
+      <div class="menu-grid">
+        <div class="menu-item" style="grid-column: 1 / -1; padding: 36px 28px;">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Signature Cocktails</div>
+            <div class="menu-item-desc">Unsere Barkeeper kreieren exklusive Kreationen mit frischen Zutaten, Premium-Spirits und balkanischer Inspiration. Lassen Sie sich von der Tages-Auswahl überraschen oder genießen Sie unsere Klassiker.</div>
+          </div>
+          <div class="menu-item-price">6,50 – 8,50 EUR</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     GALERIE
+     ============================================================ -->
+<section id="galerie" aria-label="Bildgalerie">
+  <div class="container">
+
+    <div class="gallery-header">
+      <span class="section-label reveal">Einblicke</span>
+      <h2 class="section-title reveal" data-delay="100">Unsere Galerie</h2>
+      <div class="section-divider reveal" data-delay="150" style="margin: 0 auto 0;"></div>
+    </div>
+
+    <!-- Filter -->
+    <div class="gallery-filters reveal" data-delay="200" role="group" aria-label="Galerie Filter">
+      <button class="filter-btn active" data-filter="alle">Alle</button>
+      <button class="filter-btn" data-filter="speisen">Speisen</button>
+      <button class="filter-btn" data-filter="cocktails">Cocktails</button>
+      <button class="filter-btn" data-filter="interieur">Interieur</button>
+      <button class="filter-btn" data-filter="team">Team</button>
+    </div>
+
+    <!-- Masonry grid -->
+    <div class="gallery-masonry">
+
+      <div class="gallery-item reveal" data-category="speisen">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Gegrillter Oktopus auf Olivenöl-Bett" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Speisen</small>
+          <span>Gegrillter Oktopus</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="100" data-category="interieur">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Elegantes Restaurantambiente" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Interieur</small>
+          <span>Unser Ambiente</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="150" data-category="cocktails">
+        <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=600&q=80" alt="Signature Cocktail mit frischen Zutaten" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Cocktails</small>
+          <span>Signature Cocktail</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="200" data-category="speisen">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Zartes Rumpsteak vom Grill" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Speisen</small>
+          <span>Rumpsteak vom Grill</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="100" data-category="interieur">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Gemütliche Bar im Panorama" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Interieur</small>
+          <span>Unsere Bar</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="150" data-category="speisen">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Frischer Salat mit Burrata" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Speisen</small>
+          <span>Burrata mit Tomaten</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="200" data-category="team">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Unser Küchenchef bei der Arbeit" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Team</small>
+          <span>Unser Küchenchef</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="100" data-category="cocktails">
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80" alt="Eleganter Aperitif am Abend" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Cocktails</small>
+          <span>Abend-Aperitif</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="150" data-category="speisen">
+        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=80" alt="Hausgemachte Pasta" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Speisen</small>
+          <span>Hausgemachte Gnocchi</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="200" data-category="interieur">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Romantisches Abendessen" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Interieur</small>
+          <span>Abendatmosphäre</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="100" data-category="team">
+        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=600&q=80" alt="Das Team des Panorama Restaurant" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Team</small>
+          <span>Unser Team</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-delay="150" data-category="speisen">
+        <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=600&q=80" alt="Dessert — Pistaziencreme" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <small>Speisen</small>
+          <span>Pistaziencreme</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Bildvergrößerung" aria-modal="true">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Schließen">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+</div>
+
+
+<!-- ============================================================
+     RESERVIERUNG
+     ============================================================ -->
+<section id="reservierung" aria-label="Tisch reservieren">
+  <div class="container">
+
+    <div class="reservation-header">
+      <span class="section-label reveal">Tisch Reservieren</span>
+      <h2 class="section-title reveal" data-delay="100">Reservieren Sie<br>Ihren Platz</h2>
+      <div class="section-divider reveal" data-delay="150"></div>
+      <p class="reservation-subtitle reveal" data-delay="200">
+        Sichern Sie sich Ihren Tisch und genießen Sie einen unvergesslichen Abend bei uns.
+      </p>
+    </div>
+
+    <div class="reservation-form reveal" data-delay="250">
+
+      <form id="reservationForm" novalidate>
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="fullName">Vor- und Nachname</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Max Mustermann" required autocomplete="name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-Mail-Adresse</label>
+            <input type="email" id="email" name="email" placeholder="max@beispiel.de" required autocomplete="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Telefonnummer</label>
+            <input type="tel" id="phone" name="phone" placeholder="+49 123 456789" autocomplete="tel" />
+          </div>
+
+          <div class="form-group">
+            <label for="date">Datum der Reservierung</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="time">Uhrzeit</label>
+            <select id="time" name="time" required>
+              <option value="" disabled selected>Uhrzeit wählen</option>
+              <option>12:00 Uhr</option>
+              <option>12:30 Uhr</option>
+              <option>13:00 Uhr</option>
+              <option>13:30 Uhr</option>
+              <option>14:00 Uhr</option>
+              <option>14:30 Uhr</option>
+              <option>15:00 Uhr</option>
+              <option>15:30 Uhr</option>
+              <option>16:00 Uhr</option>
+              <option>16:30 Uhr</option>
+              <option>17:00 Uhr</option>
+              <option>17:30 Uhr</option>
+              <option>18:00 Uhr</option>
+              <option>18:30 Uhr</option>
+              <option>19:00 Uhr</option>
+              <option>19:30 Uhr</option>
+              <option>20:00 Uhr</option>
+              <option>20:30 Uhr</option>
+              <option>21:00 Uhr</option>
+              <option>21:30 Uhr</option>
+              <option>22:00 Uhr</option>
+              <option>22:30 Uhr</option>
+              <option>23:00 Uhr</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="guests">Anzahl der Personen</label>
+            <select id="guests" name="guests" required>
+              <option value="" disabled selected>Anzahl wählen</option>
+              <option>1 Person</option>
+              <option>2 Personen</option>
+              <option>3 Personen</option>
+              <option>4 Personen</option>
+              <option>5 Personen</option>
+              <option>6 Personen</option>
+              <option>7 Personen</option>
+              <option>8 Personen</option>
+              <option>9 Personen</option>
+              <option>10 Personen</option>
+              <option>11–15 Personen</option>
+              <option>16–20 Personen</option>
+              <option>20+ Personen</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="wishes">Besondere Wünsche</label>
+            <textarea id="wishes" name="wishes" placeholder="Allergien, Anlässe, Sitzwünsche..."></textarea>
+          </div>
+
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <div class="spinner"></div>
+            <span class="btn-text">Jetzt Reservieren</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Success message -->
+      <div class="form-success" id="formSuccess" role="alert">
+        <div class="form-success-icon">✓</div>
+        <h3>Vielen Dank!</h3>
+        <p>
+          Ihre Reservierung wurde erfolgreich übermittelt.<br>
+          Wir melden uns in Kürze bei Ihnen.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     KONTAKT
+     ============================================================ -->
+<section id="kontakt" aria-label="Kontakt und Anfahrt">
+  <div class="container">
+
+    <div class="kontakt-grid">
+
+      <!-- Info column -->
+      <div class="kontakt-info">
+        <span class="section-label reveal">Finden Sie uns</span>
+        <h2 class="section-title reveal" data-delay="100">Kontakt &<br>Öffnungszeiten</h2>
+        <div class="section-divider reveal" data-delay="150"></div>
+
+        <div class="kontakt-blocks">
+
+          <div class="kontakt-block reveal" data-delay="200">
+            <div class="kontakt-block-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="kontakt-block-text">
+              <h4>Adresse</h4>
+              <p>Rommanplatz 42<br>11000 München, Deutschland</p>
+            </div>
+          </div>
+
+          <div class="kontakt-block reveal" data-delay="280">
+            <div class="kontakt-block-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 2.22 2 2 0 012.03 0h3a2 2 0 012 1.72c.13 1 .37 1.98.72 2.92a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.16-1.16a2 2 0 012.11-.45c.94.35 1.92.59 2.92.72a2 2 0 011.72 2z"/></svg>
+            </div>
+            <div class="kontakt-block-text">
+              <h4>Telefon</h4>
+              <a href="tel:+38100000000">+381 00 000 000</a>
+            </div>
+          </div>
+
+          <div class="kontakt-block reveal" data-delay="360">
+            <div class="kontakt-block-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="kontakt-block-text">
+              <h4>E-Mail</h4>
+              <a href="mailto:info@panorama.rs">info@panorama.rs</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Öffnungszeiten -->
+        <div class="oeffnungszeiten reveal" data-delay="440">
+          <h4>Öffnungszeiten</h4>
+          <div class="oeffnungszeiten-row">
+            <span>Montag – Freitag</span>
+            <span>12:00 – 23:00 Uhr</span>
+          </div>
+          <div class="oeffnungszeiten-row">
+            <span>Samstag – Sonntag</span>
+            <span>11:00 – 24:00 Uhr</span>
+          </div>
+        </div>
+
+        <!-- Social media -->
+        <div class="social-links reveal" data-delay="520">
+          <!-- Instagram -->
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <!-- Facebook -->
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <!-- TripAdvisor owl icon (simplified) -->
+          <a href="#" class="social-link" aria-label="TripAdvisor">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4z"/><path d="M8 8l-2-3M16 8l2-3"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Map column -->
+      <div class="map-wrap reveal-right">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2830.8!2d20.4674!3d44.8176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDTCsDQ5JzAzLjQiTiAyMMKwMjgnMDIuNiJF!5e0!3m2!1sde!2srs!4v1600000000000"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Standort Panorama Restaurant auf Google Maps"
+        ></iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-brand-logo">
+          <div class="nav-logo-icon">C</div>
+          <div class="footer-brand-logo-text">
+            Panorama
+            <span>Restaurant</span>
+          </div>
+        </div>
+        <p class="footer-tagline">
+          Moderne Balkanküche seit 2012 — ein kulinarisches Erlebnis,
+          das Tradition mit Leidenschaft verbindet.
+        </p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TripAdvisor">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="#hero">Startseite</a></li>
+          <li><a href="#ueber-uns">Über Uns</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#speisekarte">Speisekarte</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <!-- Öffnungszeiten -->
+      <div class="footer-col">
+        <h5>Öffnungszeiten</h5>
+        <ul>
+          <li style="color:rgba(255,255,255,0.5); font-size:0.88rem; line-height:1.6;">Mo – Fr<br><span style="color:rgba(255,255,255,0.75);">12:00 – 23:00 Uhr</span></li>
+          <li style="color:rgba(255,255,255,0.5); font-size:0.88rem; line-height:1.6; margin-top:10px;">Sa – So<br><span style="color:rgba(255,255,255,0.75);">11:00 – 24:00 Uhr</span></li>
+          <li style="margin-top:16px;">
+            <a href="#reservierung" class="btn-cta" style="font-size:0.74rem; padding:9px 18px;">Tisch Reservieren</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-copyright">
+        Alle Rechte vorbehalten &copy; 2025 Panorama Restaurant
+      </p>
+      <div class="footer-bottom-links">
+        <a href="#">Datenschutz</a>
+        <a href="#">Impressum</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
